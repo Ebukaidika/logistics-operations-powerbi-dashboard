@@ -5,8 +5,24 @@ An end-to-end **Power BI** business intelligence solution developed as a capston
 ---
 
 ## 📊 Dashboard Preview
-*(Upload your Power BI screenshots into an `/assets` folder and link them here, e.g., `![Executive Overview](assets/overview.png)`)*
 
+![All Dashboards Overview](<ts academy capstone.jpg>)
+
+### 1. Executive Operations Overview
+![Executive Operations Overview](<ts academy capstone executive overview.jpg>)
+*Highlights: $262.53M total revenue, $159.60M total profit, $95.59M fuel cost, $5.73M maintenance cost, $1.60M vehicle damage cost, top 5 routes (`RTE00016` at $10.1M), and revenue by customer type (Contract 37.63%, Dedicated 31.56%, Spot 30.81%).*
+
+### 2. Fleet and Fuel Performance Dashboard
+![Fleet and Fuel Performance Dashboard](<ts academy capstone fleet performance.jpg>)
+*Highlights: 300 total fleet vehicles, 85K completed trips, 18.95M fuel gallons used, top maintenance cost outlier (`TRK00003` at $90K), and performance breakdown by truck make (Volvo, International, Peterbilt, Freightliner, Mack, Kenworth).*
+
+### 3. Customer and Loads Performance Dashboard
+![Customer and Loads Performance Dashboard](<ts academy capstone customer performance.jpg>)
+*Highlights: 200 total customers (168 active), $537.65M annual revenue potential, 122M total miles, 2bn lbs total load weight, and top customers led by First Group ($9.1M revenue, 83M lbs, 3.0K loads).*
+
+### 4. Driver, Safety, and Service Quality Dashboard
+![Driver, Safety, and Service Quality Dashboard](<ts academy capstone driver and safety.jpg>)
+*Highlights: 124 active drivers, 55.67% on-time rate, 7.01 average idle hours, 170 total incidents (64 preventable), incident breakdown by type, and top drivers by incidents and distance traveled.*
 ---
 
 ## 🎯 Project Objectives
@@ -53,10 +69,3 @@ The goal was to move beyond isolated charts and build a unified analytical model
 5. **Manage Customer Concentration:** Protect and expand high-value accounts while building strategies to diversify revenue across mid-tier customers.
 
 ---
-
-## 📁 Suggested Repository Structure
-```text
-logistics-operations-powerbi-dashboard/
-├── assets/                 # Dashboard screenshots / GIF walkthrough
-├── dashboard/              # .pbix file (if data is shareable/anonymized)
-└── README.md               # Project documentation & insights
